@@ -1,0 +1,236 @@
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap");
+@import "tw-animate-css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+
+  --background: 240 47% 5%;
+  --foreground: 255 100% 97%;
+
+  --card: 240 40% 8%;
+  --card-foreground: 255 100% 97%;
+
+  --popover: 240 40% 8%;
+  --popover-foreground: 255 100% 97%;
+
+  --primary: 263 70% 58%;
+  --primary-foreground: 255 100% 97%;
+
+  --secondary: 263 30% 18%;
+  --secondary-foreground: 255 100% 97%;
+
+  --muted: 240 25% 15%;
+  --muted-foreground: 240 10% 65%;
+
+  --accent: 263 30% 18%;
+  --accent-foreground: 255 100% 97%;
+
+  --destructive: 0 72% 51%;
+
+  --border: 263 30% 22%;
+  --input: 263 30% 22%;
+  --ring: 263 70% 58%;
+
+  --radius: 0.625rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 10px;
+}
+
+body {
+  background: #070817;
+  color: #f5f3ff;
+  font-family: Vazirmatn, sans-serif;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: #6d28d9;
+  color: white;
+}
+
+.bg-grid {
+  background-image: radial-gradient(rgba(139, 92, 246, 0.15) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.glow {
+  box-shadow: 0 0 45px rgba(124, 58, 237, 0.16);
+}
+
+.wave {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.65;
+  filter: blur(1px);
+  background: radial-gradient(ellipse at center, rgba(109, 40, 217, 0.35), transparent 65%);
+}
+
+[id] {
+  scroll-padding-top: 10px;
+}
+
+/* Aparat player sizing */
+
+.aparat-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #09090b;
+}
+
+.aparat-iframe {
+  display: block;
+  border: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.aparat-wrapper iframe {
+  max-width: none;
+}
+
+/* Remove scrollbar arrows */
+
+::-webkit-scrollbar-button,
+::-webkit-scrollbar-button:single-button,
+::-webkit-scrollbar-button:vertical,
+::-webkit-scrollbar-button:horizontal,
+::-webkit-scrollbar-button:start,
+::-webkit-scrollbar-button:end,
+::-webkit-scrollbar-button:increment,
+::-webkit-scrollbar-button:decrement {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  appearance: none !important;
+}
+
+/* Thin scrollbar */
+
+::-webkit-scrollbar {
+  width: 4px !important;
+  height: 4px !important;
+}
+
+/* Transparent track */
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-track-piece {
+  background: transparent !important;
+}
+
+/* Purple thumb */
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.4) !important;
+  border-radius: 999px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.7) !important;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent !important;
+}
+
+/* Firefox */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(139, 92, 246, 0.4) transparent;
+}
+
+/* Video description scrollbar - hidden until hover */
+
+.video-description-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+.video-description-scroll:hover {
+  scrollbar-color: rgba(139, 92, 246, 0.65) transparent;
+}
+
+.video-description-scroll::-webkit-scrollbar {
+  width: 4px !important;
+  height: 0 !important;
+}
+
+.video-description-scroll::-webkit-scrollbar-button {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.video-description-scroll::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+.video-description-scroll::-webkit-scrollbar-thumb {
+  background: transparent !important;
+  border-radius: 999px !important;
+}
+
+.video-description-scroll:hover::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.65) !important;
+}
+
+.video-description-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.9) !important;
+}
+
+.video-description-scroll::-webkit-scrollbar-corner {
+  background: transparent !important;
+}
+
+/* Persian numbers */
+
+.steps-number {
+  font-family: "Vazirmatn", sans-serif !important;
+  font-variant-numeric: normal !important;
+  font-feature-settings: normal !important;
+}
+
+/* Shadcn base */
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    font-family: "Vazirmatn", sans-serif !important;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Vazirmatn", sans-serif !important;
+  }
+}

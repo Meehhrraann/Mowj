@@ -1,0 +1,1 @@
+import mongoose from 'mongoose';const schema=new mongoose.Schema({heroTitle:String,heroSubtitle:String,contactPhone:String,contactEmail:String,faq:[{question:String,answer:String}],services:[{title:String,description:String}]},{timestamps:true});export default mongoose.models.Settings||mongoose.model('Settings',schema);

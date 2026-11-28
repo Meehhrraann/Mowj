@@ -1,0 +1,1 @@
+import mongoose from 'mongoose';const schema=new mongoose.Schema({title:String,slug:{type:String,unique:true},description:String,sortOrder:Number},{timestamps:true});export default mongoose.models.Category||mongoose.model('Category',schema);
