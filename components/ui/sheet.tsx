@@ -3,9 +3,10 @@
 import * as React from "react";
 import { Dialog as SheetPrimitive } from "@base-ui/react/dialog";
 import { X } from "lucide-react";
+import type { ComponentProps } from "react";
 
-function Sheet(props) {
-  return <SheetPrimitive.Root {...props} />;
+function Sheet(props: ComponentProps<typeof SheetPrimitive.Root>) {
+    return <SheetPrimitive.Root {...props} />;
 }
 
 function SheetTrigger(props) {
