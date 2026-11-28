@@ -1,4 +1,3 @@
-
 "use client";
 
 import * as React from "react";
@@ -76,18 +75,14 @@ function SheetHeader({
   className = "",
   ...props
 }: React.ComponentProps<"div">) {
-  return (
-    <div className={`flex flex-col gap-2 p-4 ${className}`} {...props} />
-  );
+  return <div className={`flex flex-col gap-2 p-4 ${className}`} {...props} />;
 }
 
 function SheetFooter({
   className = "",
   ...props
 }: React.ComponentProps<"div">) {
-  return (
-    <div className={`mt-auto flex flex-col gap-2 p-4 ${className}`} {...props} />
-  );
+  return <div className={`mt-auto flex flex-col gap-2 p-4 ${className}`} {...props} />;
 }
 
 function SheetTitle({
