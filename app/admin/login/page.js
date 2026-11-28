@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 export default function Login() {
   const [email, setEmail] = useState(""),
     [password, setPassword] = useState(""),
@@ -23,9 +24,9 @@ export default function Login() {
   return (
     <main className="min-h-screen grid place-items-center bg-grid p-4">
       <form onSubmit={submit} className="w-full max-w-md rounded-3xl border border-violet-400/20 bg-slate-900/80 p-7">
-        <a href="/" className="text-violet-300">
+        <Link  href="/" className="text-violet-300">
           ← بازگشت به سایت
-        </a>
+        </Link >
         <h1 className="mt-5 text-2xl font-bold">ورود مدیریت</h1>
         <label className="mt-5 block text-sm">
           ایمیل

@@ -1,9 +1,11 @@
+import Link from "next/link";
+
 export function Button({ children, href = "#", variant = "primary", ...props }) {
   const cls = variant === "outline" ? "border border-violet-300/30 bg-white/5 hover:bg-white/10" : "bg-gradient-to-r from-violet-700 to-purple-500 hover:brightness-110 shadow-glow";
   return (
-    <a href={href} className={`inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition ${cls}`} {...props}>
+    <Link  href={href} className={`inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition ${cls}`} {...props}>
       {children}
-    </a>
+    </Link >
   );
 }
 export function SectionTitle({ title, subtitle }) {
